@@ -280,7 +280,6 @@ class TestPersonasAndComparativeMatrix(unittest.TestCase):
         readme_en = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
         readme_de = (REPO_ROOT / "README_de.md").read_text(encoding="utf-8")
         for doc in [readme_en, readme_de]:
-            self.assertIn("IDLE", doc)
             self.assertIn("VS Code", doc)
             self.assertIn("PyCharm", doc)
             self.assertIn("PythonBox", doc)

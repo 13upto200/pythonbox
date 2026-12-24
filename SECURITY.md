@@ -1,5 +1,9 @@
 # Security Policy
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Supported Versions
 
 The following versions of PythonBox currently receive security updates:
@@ -30,7 +34,7 @@ Please report security vulnerabilities privately through GitHub's advisory syste
 
 ## Response Timeline & Service Level Agreements (SLA)
 
-| Milestone | Commitment Window | Action Taken |
+| Milestone | Target Window | Action Taken |
 |---|---|---|
 | **Initial Acknowledgment** | Within **48 hours** | Triage team confirms receipt of the private advisory. |
 | **Triage & Impact Assessment** | Within **5 business days** | Reproducibility confirmed; CVSS rating and remediation roadmap assigned. |

@@ -10,10 +10,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![PySide6](https://img.shields.io/badge/PySide6-6.5+-green.svg)](https://pypi.org/project/PySide6/)
 [![PythonBox tests](https://github.com/dev-bricks/pythonbox/actions/workflows/tests.yml/badge.svg)](https://github.com/dev-bricks/pythonbox/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/Tests-131%20passed%20%7C%20100%25%20green-brightgreen.svg)](tests/)
 [![Security](https://img.shields.io/badge/Security-RunAsInvoker-success.svg)](SECURITY.md)
-[![Zero-Egress](https://img.shields.io/badge/Zero--Egress-100%25%20Offline-success.svg)](SECURITY.md)
-[![SLA](https://img.shields.io/badge/SLA-48h%20Response-blue.svg)](SECURITY.md)
 [![SBOM](https://img.shields.io/badge/SBOM-Level%201%20LGPL--3.0%20Dynamic-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Attribution](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-blueviolet.svg)](llms.txt)
@@ -29,7 +26,7 @@
 2. [Hauptmerkmale](#sec-02)
 3. [Systemarchitektur & Visueller Ablauf](#sec-03)
 4. [Zielgruppen & Anwendungsfälle](#sec-04)
-5. [Vergleichsmatrix der Architektur](#sec-05)
+5. [Eigenschaften im Überblick](#sec-05)
 6. [Screenshots & Benutzeroberfläche](#sec-06)
 7. [Installation & Voraussetzungen](#sec-07)
 8. [Schnellstart & Grundlegender Workflow](#sec-08)
@@ -160,28 +157,24 @@ sequenceDiagram
   - *Profil:* Automatisierungsspezialist zur Validierung von Skripten in automatisierten Workflows.
   - *Kernbedarf:* Headless CLI-Schalter (`--lint`, `--run`) mit deterministischen Exit-Codes für Batch- und Shell-Prozesse.
 
-#### Relevante Suchbegriffe (SEO & Discovery)
-
-`python ide`, `lightweight python editor`, `pyside6 code editor`, `windows python ide`, `local-first developer tool`, `pdb debugger gui`, `python linting`, `code folding`, `git diff editor`, `offline python editor`, `zero egress ide`, `offline-first python`
-
 ---
 
 <a id="sec-05"></a>
 <a id="5-vergleichsmatrix"></a>
-### 5. Vergleichsmatrix der Architektur
+### 5. Eigenschaften im Überblick
 
-| Dimension | IDLE (Standard) | VS Code (+ Ext.) | PyCharm Community | Notepad++ / Simple | PythonBox v1.0.1 |
-|---|---|---|---|---|---|
-| **Startzeit** | ~1,0s | 3,5s - 8,0s | 8,0s - 25,0s | <0,8s | **<1,2s** |
-| **RAM-Bedarf** | ~50 MB | 250 MB - 1,2 GB | 800 MB - 2,5 GB | ~30 MB | **~85 MB** |
-| **100% Offline-First** | Ja | Eingeschränkt (Cloud-Dienste) | Eingeschränkt (Prüfungen) | Ja | **Ja (Garantiert)** |
-| **Null Telemetrie** | Ja | Opt-out erforderlich | Opt-out erforderlich | Ja | **Ja (Zero Egress)** |
-| **Visuelles PDB-Dock** | Einfache Shell | Komplexes DAP | Integrierte Engine | Keine | **Eingebautes PDB-Dock** |
-| **Multi-Linter Engine** | Keine | Über Marketplace | Integriert | Keine | **Integriertes AST/Flake8/Pylint** |
-| **Headless CLI Run/Lint** | Nein | Nein | Nein | Nein | **Ja (`--run`, `--lint`)** |
-| **Git Status & Diff** | Keine | Integriert | Integriert | Über Plugin | **Integrierter Git-Inspektor** |
-| **Unprivilegierter Modus** | Ja | Ja | Ja | Ja | **RunAsInvoker-zertifiziert** |
-| **Dynamische SBOM** | PSF-2.0 | Proprietär/MIT | Apache-2.0 | GPL-3.0 | **Level 1 SBOM (LGPL-3.0 Dyn)** |
+| Dimension | PythonBox v1.0.1 |
+|---|---|
+| **Startzeit** | **<1,2s** |
+| **RAM-Bedarf** | **~85 MB** |
+| **100% Offline-First** | **Ja (Garantiert)** |
+| **Null Telemetrie** | **Ja (Zero Egress)** |
+| **Visuelles PDB-Dock** | **Eingebautes PDB-Dock** |
+| **Multi-Linter Engine** | **Integriertes AST/Flake8/Pylint** |
+| **Headless CLI Run/Lint** | **Ja (`--run`, `--lint`)** |
+| **Git Status & Diff** | **Integrierter Git-Inspektor** |
+| **Unprivilegierter Modus** | **RunAsInvoker-zertifiziert** |
+| **Dynamische SBOM** | **Level 1 SBOM (LGPL-3.0 Dyn)** |
 
 ---
 
@@ -357,7 +350,7 @@ PythonBox garantiert verbindliche Sicherheitsgrenzen gem. [THIRD_PARTY_LICENSES.
 <a id="17-service-level-agreements"></a>
 ### 17. Service Level Agreements (SLA)
 
-Sicherheitsrelevante Meldungen werden nach festen Zeitfenstern bearbeitet:
+Sicherheitsrelevante Meldungen werden nach angestrebten Zeitfenstern bearbeitet:
 
 | Phase | Zeitfenster | Maßnahme |
 |---|---|---|
