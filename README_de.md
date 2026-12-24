@@ -350,7 +350,7 @@ PythonBox garantiert verbindliche Sicherheitsgrenzen gem. [THIRD_PARTY_LICENSES.
 <a id="17-service-level-agreements"></a>
 ### 17. Service Level Agreements (SLA)
 
-Sicherheitsrelevante Meldungen werden nach festen Zeitfenstern bearbeitet:
+Sicherheitsrelevante Meldungen werden nach angestrebten Zeitfenstern bearbeitet:
 
 | Phase | Zeitfenster | Maßnahme |
 |---|---|---|

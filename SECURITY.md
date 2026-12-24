@@ -34,7 +34,7 @@ Please report security vulnerabilities privately through GitHub's advisory syste
 
 ## Response Timeline & Service Level Agreements (SLA)
 
-| Milestone | Commitment Window | Action Taken |
+| Milestone | Target Window | Action Taken |
 |---|---|---|
 | **Initial Acknowledgment** | Within **48 hours** | Triage team confirms receipt of the private advisory. |
 | **Triage & Impact Assessment** | Within **5 business days** | Reproducibility confirmed; CVSS rating and remediation roadmap assigned. |

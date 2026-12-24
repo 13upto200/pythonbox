@@ -350,9 +350,9 @@ PythonBox enforces strict local-first security boundaries documented in [THIRD_P
 <a id="17-security-sla"></a>
 ### 17. Service Level Agreements (SLA)
 
-Security vulnerabilities and defect reports are handled under structured commitments:
+Security vulnerabilities and defect reports are handled with these response goals:
 
-| Milestone | Commitment Window | Action Taken |
+| Milestone | Target Window | Action Taken |
 |---|---|---|
 | **Initial Acknowledgment** | Within **48 hours** | Security triage confirms receipt of private advisory. |
 | **Triage & Reproducibility** | Within **5 business days** | Defect verified, severity rated, and issue assigned. |
