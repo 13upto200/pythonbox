@@ -10,10 +10,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![PySide6](https://img.shields.io/badge/PySide6-6.5+-green.svg)](https://pypi.org/project/PySide6/)
 [![PythonBox tests](https://github.com/dev-bricks/pythonbox/actions/workflows/tests.yml/badge.svg)](https://github.com/dev-bricks/pythonbox/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/Tests-131%20passed%20%7C%20100%25%20green-brightgreen.svg)](tests/)
 [![Security](https://img.shields.io/badge/Security-RunAsInvoker-success.svg)](SECURITY.md)
-[![Zero-Egress](https://img.shields.io/badge/Zero--Egress-100%25%20Offline-success.svg)](SECURITY.md)
-[![SLA](https://img.shields.io/badge/SLA-48h%20Response-blue.svg)](SECURITY.md)
 [![SBOM](https://img.shields.io/badge/SBOM-Level%201%20LGPL--3.0%20Dynamic-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Attribution](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-blueviolet.svg)](llms.txt)
@@ -29,7 +26,7 @@
 2. [Key Capabilities](#sec-02)
 3. [System Architecture & Visual Flow](#sec-03)
 4. [Target Personas & Use Cases](#sec-04)
-5. [Comparative Architectural Matrix](#sec-05)
+5. [At a glance](#sec-05)
 6. [Screenshots & UI Walkthrough](#sec-06)
 7. [Installation & Prerequisites](#sec-07)
 8. [Quickstart & Basic Workflow](#sec-08)
@@ -160,28 +157,24 @@ sequenceDiagram
   - *Profile:* Automation maintainer verifying script correctness across diverse environments.
   - *Primary Need:* Headless CLI flags (`--lint`, `--run`) emitting deterministic exit codes for shell scripts.
 
-#### High-Intent Search Queries
-
-`python ide`, `lightweight python editor`, `pyside6 code editor`, `windows python ide`, `local-first developer tool`, `pdb debugger gui`, `python linting`, `code folding`, `git diff editor`, `offline python editor`, `zero egress ide`, `offline-first python`
-
 ---
 
 <a id="sec-05"></a>
 <a id="5-comparative-matrix"></a>
-### 5. Comparative Architectural Matrix
+### 5. At a glance
 
-| Dimension | IDLE (Standard) | VS Code (+ Ext.) | PyCharm Community | Notepad++ / Simple | PythonBox v1.0.1 |
-|---|---|---|---|---|---|
-| **Startup Latency** | ~1.0s | 3.5s - 8.0s | 8.0s - 25.0s | <0.8s | **<1.2s** |
-| **RAM Footprint** | ~50 MB | 250 MB - 1.2 GB | 800 MB - 2.5 GB | ~30 MB | **~85 MB** |
-| **100% Offline-First** | Yes | Partial (cloud telemetry) | Partial (license checks) | Yes | **Yes (Guaranteed)** |
-| **Zero Telemetry** | Yes | Requires opt-out | Requires opt-out | Yes | **Yes (Zero Egress)** |
-| **Visual PDB Panel** | Basic shell | Complex DAP | Full IDE | None | **Built-in docked PDB** |
-| **Multi-Linter Engine** | None | Via marketplace | Built-in | None | **Built-in AST/Flake8/Pylint** |
-| **Headless CLI Run/Lint** | No | No | No | No | **Yes (`--run`, `--lint`)** |
-| **Git Status & Diff** | None | Built-in | Built-in | Via plugin | **Built-in Git Inspector** |
-| **Unprivileged Mode** | Yes | Yes | Yes | Yes | **RunAsInvoker certified** |
-| **Dynamic Linking SBOM** | PSF-2.0 | Proprietary/MIT | Apache-2.0 | GPL-3.0 | **Level 1 SBOM (LGPL-3.0 Dyn)** |
+| Dimension | PythonBox v1.0.1 |
+|---|---|
+| **Startup Latency** | **<1.2s** |
+| **RAM Footprint** | **~85 MB** |
+| **100% Offline-First** | **Yes (Guaranteed)** |
+| **Zero Telemetry** | **Yes (Zero Egress)** |
+| **Visual PDB Panel** | **Built-in docked PDB** |
+| **Multi-Linter Engine** | **Built-in AST/Flake8/Pylint** |
+| **Headless CLI Run/Lint** | **Yes (`--run`, `--lint`)** |
+| **Git Status & Diff** | **Built-in Git Inspector** |
+| **Unprivileged Mode** | **RunAsInvoker certified** |
+| **Dynamic Linking SBOM** | **Level 1 SBOM (LGPL-3.0 Dyn)** |
 
 ---
 
